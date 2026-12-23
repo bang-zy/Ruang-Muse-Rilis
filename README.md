@@ -6,6 +6,10 @@
 
 <p align="center"><img src="gambar/poster.jpg" width="560" alt="Poster Ruang Muse: banyak akun, grup chat Muse, monitor kuota, lanjut di akun lain, pustaka, notifikasi dan izin, proxy, serta cadangan terenkripsi"></p>
 
+## Isi aplikasi
+
+<p align="center"><img src="gambar/isi-aplikasi.jpg" width="560" alt="Tampilan enam layar: Utama, Grup chat, Monitor, Proxy, Pustaka, dan Setelan"></p>
+
 ## Fitur
 
 | Fitur | Fungsi |
@@ -27,6 +31,12 @@
 - **Serentak**: semua menjawab sekaligus
 - **Tinjau**: semua menjawab, lalu dirangkum
 - **Estafet**: jawaban diteruskan dari satu Muse ke berikutnya
+
+<details><summary><b>Lihat daftar fitur lengkap</b></summary>
+
+<p align="center"><img src="gambar/fitur-lengkap.jpg" width="560" alt="Daftar lengkap fitur akun, grup chat, ruang akun, kuota, notifikasi, proxy, otomasi, data, dan keamanan"></p>
+
+</details>
 
 ## Cara pasang
 
